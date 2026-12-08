@@ -1,0 +1,20 @@
+{
+  "name": "easyino",
+  "package": "easyino",
+  "version": "1.0.0",
+  "title": "مكتبة easyino — مكتبة easyino للغة APL للغة APL",
+  "description": "مكتبة easyino للغة APL. كلمات عربية للغة APL تلف حزمة easyino.",
+  "entry": "easyino_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "easyino"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "easyino"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-easyino"
+}
